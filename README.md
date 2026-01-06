@@ -1,6 +1,6 @@
-# 🌑 HearthWound – 2D Bullet-Hell Soulslike
+# 🌑 Greedling: 2D Boss Rush
 
-**HearthWound** is a fast-paced **2D bullet-hell soulslike** focused on precision, pattern mastery, and intense boss encounters.  
+**Greedling: 2D Boss Rush** is a fast-paced **2D bullet-hell soulslike** focused on precision, pattern mastery, and intense boss encounters.  
 Inspired by titles such as **Hollow Knight**, **Dead Cells**, and classic bullet-hell design, the game combines responsive combat, tight hitbox dodging, and multi-phase battles.
 
 This repository serves as a **showcase** for the project: gameplay previews, design goals, and technical overview.  
@@ -16,7 +16,7 @@ Players explore a decaying, atmospheric world while facing handcrafted bosses, e
 - Escalating difficulty across multiple phases  
 - High readability but punishing mistakes  
 
-HearthWound emphasizes:
+Greedling emphasizes:
 
 - Player skill and reactive movement  
 - Clear telegraphs and tight dodging  
@@ -78,7 +78,7 @@ HearthWound emphasizes:
 
 ## 📌 Project Status
 
-HearthWound is currently **in development** as a prototype focused on boss design, combat feel, and bullet-hell patterns.  
+Greedling is currently **in development** as a finished product focused on boss design, combat feel, and bullet-hell patterns.  
 The goal is to refine core combat and encounter design before expanding into a larger world.
 
 ---
